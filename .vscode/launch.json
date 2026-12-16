@@ -6,10 +6,18 @@
             "type": "cppdbg",
             "request": "launch",
             "program": "${workspaceFolder}/${fileBasenameNoExtension}",
+            "args": ["${input:cliArg}"],
             "cwd": "${workspaceFolder}",
             "MIMode": "lldb",
             "preLaunchTask": "build active file",
             "externalConsole": true
+        }
+    ],
+    "inputs": [
+        {
+            "id": "cliArg",
+            "type": "promptString",
+            "description": "Enter command-line argument (argv[1]):"
         }
     ]
 }
